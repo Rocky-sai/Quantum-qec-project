@@ -1,0 +1,16 @@
+decoder_a,decoder_b,mean_accuracy_diff,p_value
+dense_nn,gnn,-0.005249999999999977,0.3995334888370543
+dense_nn,hybrid_ai_plus_bitflip,0.0,1.0
+dense_nn,qldpc_bitflip,-0.02024999999999999,0.025324891702765744
+dense_nn,qldpc_pymatching_projected,-0.15774999999999995,0.005998000666444518
+dense_nn,repetition_majority,-0.45899999999999996,0.006331222925691436
+gnn,hybrid_ai_plus_bitflip,0.005249999999999977,0.396867710763079
+gnn,qldpc_bitflip,-0.015000000000000013,0.06431189603465512
+gnn,qldpc_pymatching_projected,-0.15249999999999997,0.004998333888703766
+gnn,repetition_majority,-0.45375,0.009330223258913695
+hybrid_ai_plus_bitflip,qldpc_bitflip,-0.02024999999999999,0.02332555814728424
+hybrid_ai_plus_bitflip,qldpc_pymatching_projected,-0.15774999999999995,0.00866377874041986
+hybrid_ai_plus_bitflip,repetition_majority,-0.45899999999999996,0.01299566811062979
+qldpc_bitflip,qldpc_pymatching_projected,-0.13749999999999996,0.010329890036654448
+qldpc_bitflip,repetition_majority,-0.43875,0.006664445184938354
+qldpc_pymatching_projected,repetition_majority,-0.30125,0.003332222592469177

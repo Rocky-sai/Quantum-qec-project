@@ -1,0 +1,6 @@
+"profile","best_decoder","best_accuracy","best_nontrivial_decoder","best_nontrivial_accuracy","fastest_decoder","fastest_us"
+"tiny_mixed","repetition_majority","1","qldpc_pymatching_projected","0.6","repetition_majority","0.142499920912087"
+"fast_mixed_dense","repetition_majority","1","qldpc_pymatching_projected","0.69875","repetition_majority","0.0545500661246479"
+"tiny_toy","repetition_majority","1","qldpc_pymatching_projected","0.6","repetition_majority","0.226749980356544"
+"tiny_hgp","repetition_majority","1","qldpc_pymatching_projected","0.6","repetition_majority","0.19424973288551"
+"tiny_lifted","repetition_majority","1","qldpc_pymatching_projected","0.6","repetition_majority","0.153250293806195"

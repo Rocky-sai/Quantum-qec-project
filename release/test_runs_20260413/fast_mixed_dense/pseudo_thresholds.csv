@@ -1,0 +1,6 @@
+code_family,pseudo_threshold
+surface,0.0016666666666666666
+repetition,0.001
+qldpc:toy,0.001
+qldpc:hgp,0.001
+qldpc:lifted,0.001

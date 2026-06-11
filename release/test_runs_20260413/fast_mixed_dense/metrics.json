@@ -1,0 +1,546 @@
+{
+  "dense_train": {
+    "train_loss": 0.10649263918399811,
+    "val_loss": 0.11343953251838684,
+    "val_bit_accuracy": 0.9678541666666667,
+    "train_seconds": 0.6844048999482766
+  },
+  "gnn_train": {
+    "train_loss": 0.07797790974378586,
+    "val_loss": 0.07977971643209457,
+    "val_bit_accuracy": 0.9799583333333334,
+    "train_seconds": 7.539727700059302
+  },
+  "dense_benchmark": {
+    "bit_accuracy": 0.974625,
+    "exact_accuracy": 0.57125,
+    "avg_decode_time_us": 1.9481249910313636,
+    "syndrome_consistency": 0.59875
+  },
+  "gnn_benchmark": {
+    "bit_accuracy": 0.9781875,
+    "exact_accuracy": 0.5625,
+    "avg_decode_time_us": 118.89762492501177,
+    "syndrome_consistency": 0.6075
+  },
+  "decoder_seed_rows": [
+    {
+      "seed": 1000.0,
+      "decoder": "dense_nn",
+      "accuracy": 0.54375,
+      "bit_accuracy": 0.9744375,
+      "syndrome_consistency": 0.57625,
+      "avg_decode_time_us": 2.7338750078342855
+    },
+    {
+      "seed": 1000.0,
+      "decoder": "gnn",
+      "accuracy": 0.5375,
+      "bit_accuracy": 0.9789791666666666,
+      "syndrome_consistency": 0.59125,
+      "avg_decode_time_us": 120.3113749215845
+    },
+    {
+      "seed": 1000.0,
+      "decoder": "qldpc_bitflip",
+      "accuracy": 0.55375,
+      "avg_decode_time_us": 1206.630122178467
+    },
+    {
+      "seed": 1000.0,
+      "decoder": "qldpc_pymatching_projected",
+      "accuracy": 0.70875,
+      "syndrome_consistency": 0.865,
+      "avg_decode_time_us": 0.45200009481050074
+    },
+    {
+      "seed": 1000.0,
+      "decoder": "repetition_majority",
+      "accuracy": 1.0,
+      "avg_decode_time_us": 0.0602500222157687
+    },
+    {
+      "seed": 1000.0,
+      "decoder": "hybrid_ai_plus_bitflip",
+      "accuracy": 0.54375,
+      "bit_accuracy": 0.97275,
+      "avg_decode_time_us": 1183.3425000077114
+    },
+    {
+      "seed": 1037.0,
+      "decoder": "dense_nn",
+      "accuracy": 0.53625,
+      "bit_accuracy": 0.9717916666666667,
+      "syndrome_consistency": 0.55125,
+      "avg_decode_time_us": 2.008125011343509
+    },
+    {
+      "seed": 1037.0,
+      "decoder": "gnn",
+      "accuracy": 0.545,
+      "bit_accuracy": 0.9784583333333333,
+      "syndrome_consistency": 0.6175,
+      "avg_decode_time_us": 121.18425001972355
+    },
+    {
+      "seed": 1037.0,
+      "decoder": "qldpc_bitflip",
+      "accuracy": 0.5725,
+      "avg_decode_time_us": 1065.504997241078
+    },
+    {
+      "seed": 1037.0,
+      "decoder": "qldpc_pymatching_projected",
+      "accuracy": 0.69875,
+      "syndrome_consistency": 0.84125,
+      "avg_decode_time_us": 0.4710000939667225
+    },
+    {
+      "seed": 1037.0,
+      "decoder": "repetition_majority",
+      "accuracy": 1.0,
+      "avg_decode_time_us": 0.046125060180202127
+    },
+    {
+      "seed": 1037.0,
+      "decoder": "hybrid_ai_plus_bitflip",
+      "accuracy": 0.53625,
+      "bit_accuracy": 0.9675625,
+      "avg_decode_time_us": 1260.9096249798313
+    },
+    {
+      "seed": 1074.0,
+      "decoder": "dense_nn",
+      "accuracy": 0.55375,
+      "bit_accuracy": 0.9565208333333334,
+      "syndrome_consistency": 0.5575,
+      "avg_decode_time_us": 1.9773749227169903
+    },
+    {
+      "seed": 1074.0,
+      "decoder": "gnn",
+      "accuracy": 0.5625,
+      "bit_accuracy": 0.9794583333333333,
+      "syndrome_consistency": 0.615,
+      "avg_decode_time_us": 113.94825007300824
+    },
+    {
+      "seed": 1074.0,
+      "decoder": "qldpc_bitflip",
+      "accuracy": 0.56625,
+      "avg_decode_time_us": 1102.7989990543574
+    },
+    {
+      "seed": 1074.0,
+      "decoder": "qldpc_pymatching_projected",
+      "accuracy": 0.68,
+      "syndrome_consistency": 0.84125,
+      "avg_decode_time_us": 0.6551248952746391
+    },
+    {
+      "seed": 1074.0,
+      "decoder": "repetition_majority",
+      "accuracy": 1.0,
+      "avg_decode_time_us": 0.045000051613897085
+    },
+    {
+      "seed": 1074.0,
+      "decoder": "hybrid_ai_plus_bitflip",
+      "accuracy": 0.55375,
+      "bit_accuracy": 0.9474583333333333,
+      "avg_decode_time_us": 1329.9682499200571
+    },
+    {
+      "seed": 1111.0,
+      "decoder": "dense_nn",
+      "accuracy": 0.53875,
+      "bit_accuracy": 0.9719583333333334,
+      "syndrome_consistency": 0.5775,
+      "avg_decode_time_us": 2.6440000510774553
+    },
+    {
+      "seed": 1111.0,
+      "decoder": "gnn",
+      "accuracy": 0.54875,
+      "bit_accuracy": 0.9771875,
+      "syndrome_consistency": 0.6075,
+      "avg_decode_time_us": 126.91612500930204
+    },
+    {
+      "seed": 1111.0,
+      "decoder": "qldpc_bitflip",
+      "accuracy": 0.54625,
+      "avg_decode_time_us": 1247.7415018656757
+    },
+    {
+      "seed": 1111.0,
+      "decoder": "qldpc_pymatching_projected",
+      "accuracy": 0.69,
+      "syndrome_consistency": 0.835,
+      "avg_decode_time_us": 0.8617500134278089
+    },
+    {
+      "seed": 1111.0,
+      "decoder": "repetition_majority",
+      "accuracy": 1.0,
+      "avg_decode_time_us": 0.07000009645707905
+    },
+    {
+      "seed": 1111.0,
+      "decoder": "hybrid_ai_plus_bitflip",
+      "accuracy": 0.53875,
+      "bit_accuracy": 0.970625,
+      "avg_decode_time_us": 1071.5589999745134
+    },
+    {
+      "seed": 1148.0,
+      "decoder": "dense_nn",
+      "accuracy": 0.5325,
+      "bit_accuracy": 0.955,
+      "syndrome_consistency": 0.54375,
+      "avg_decode_time_us": 2.54925005719997
+    },
+    {
+      "seed": 1148.0,
+      "decoder": "gnn",
+      "accuracy": 0.5375,
+      "bit_accuracy": 0.9755416666666666,
+      "syndrome_consistency": 0.5775,
+      "avg_decode_time_us": 119.92999992799014
+    },
+    {
+      "seed": 1148.0,
+      "decoder": "qldpc_bitflip",
+      "accuracy": 0.5675,
+      "avg_decode_time_us": 1108.8829976506531
+    },
+    {
+      "seed": 1148.0,
+      "decoder": "qldpc_pymatching_projected",
+      "accuracy": 0.71625,
+      "syndrome_consistency": 0.85,
+      "avg_decode_time_us": 0.4844999057240784
+    },
+    {
+      "seed": 1148.0,
+      "decoder": "repetition_majority",
+      "accuracy": 1.0,
+      "avg_decode_time_us": 0.05137510015629232
+    },
+    {
+      "seed": 1148.0,
+      "decoder": "hybrid_ai_plus_bitflip",
+      "accuracy": 0.5325,
+      "bit_accuracy": 0.9469583333333333,
+      "avg_decode_time_us": 1058.0147500149906
+    }
+  ],
+  "decoder_ci_summary": [
+    {
+      "decoder": "repetition_majority",
+      "accuracy": 1.0,
+      "accuracy_ci95": 0.0,
+      "avg_decode_time_us": 0.054550066124647856,
+      "avg_decode_time_us_ci95": 0.00922925735642144,
+      "seed_count": 5.0
+    },
+    {
+      "decoder": "qldpc_pymatching_projected",
+      "accuracy": 0.69875,
+      "accuracy_ci95": 0.012659650469108542,
+      "avg_decode_time_us": 0.5848750006407499,
+      "avg_decode_time_us_ci95": 0.15326474071673477,
+      "seed_count": 5.0,
+      "syndrome_consistency": 0.8465,
+      "syndrome_consistency_ci95": 0.010202124778691929
+    },
+    {
+      "decoder": "qldpc_bitflip",
+      "accuracy": 0.56125,
+      "accuracy_ci95": 0.009520386021585475,
+      "avg_decode_time_us": 1146.3117235980462,
+      "avg_decode_time_us_ci95": 67.5422695512759,
+      "seed_count": 5.0
+    },
+    {
+      "decoder": "gnn",
+      "accuracy": 0.54625,
+      "accuracy_ci95": 0.009035153568147034,
+      "avg_decode_time_us": 120.4579999903217,
+      "avg_decode_time_us_ci95": 4.038550032210624,
+      "seed_count": 5.0,
+      "bit_accuracy": 0.9779249999999999,
+      "bit_accuracy_ci95": 0.0013839187165035698,
+      "syndrome_consistency": 0.6017500000000001,
+      "syndrome_consistency_ci95": 0.014894710470499247
+    },
+    {
+      "decoder": "dense_nn",
+      "accuracy": 0.541,
+      "accuracy_ci95": 0.007201499843782535,
+      "avg_decode_time_us": 2.382525010034442,
+      "avg_decode_time_us_ci95": 0.31723410197701174,
+      "seed_count": 5.0,
+      "bit_accuracy": 0.9659416666666667,
+      "bit_accuracy_ci95": 0.008211840187429913,
+      "syndrome_consistency": 0.56125,
+      "syndrome_consistency_ci95": 0.013216381880075971
+    },
+    {
+      "decoder": "hybrid_ai_plus_bitflip",
+      "accuracy": 0.541,
+      "accuracy_ci95": 0.007201499843782535,
+      "avg_decode_time_us": 1180.7588249794208,
+      "avg_decode_time_us_ci95": 103.42133512060505,
+      "seed_count": 5.0,
+      "bit_accuracy": 0.9610708333333335,
+      "bit_accuracy_ci95": 0.011210528228708345
+    }
+  ],
+  "decoder_significance": [
+    {
+      "decoder_a": "dense_nn",
+      "decoder_b": "gnn",
+      "mean_accuracy_diff": -0.005249999999999977,
+      "p_value": 0.3995334888370543
+    },
+    {
+      "decoder_a": "dense_nn",
+      "decoder_b": "hybrid_ai_plus_bitflip",
+      "mean_accuracy_diff": 0.0,
+      "p_value": 1.0
+    },
+    {
+      "decoder_a": "dense_nn",
+      "decoder_b": "qldpc_bitflip",
+      "mean_accuracy_diff": -0.02024999999999999,
+      "p_value": 0.025324891702765744
+    },
+    {
+      "decoder_a": "dense_nn",
+      "decoder_b": "qldpc_pymatching_projected",
+      "mean_accuracy_diff": -0.15774999999999995,
+      "p_value": 0.005998000666444518
+    },
+    {
+      "decoder_a": "dense_nn",
+      "decoder_b": "repetition_majority",
+      "mean_accuracy_diff": -0.45899999999999996,
+      "p_value": 0.006331222925691436
+    },
+    {
+      "decoder_a": "gnn",
+      "decoder_b": "hybrid_ai_plus_bitflip",
+      "mean_accuracy_diff": 0.005249999999999977,
+      "p_value": 0.396867710763079
+    },
+    {
+      "decoder_a": "gnn",
+      "decoder_b": "qldpc_bitflip",
+      "mean_accuracy_diff": -0.015000000000000013,
+      "p_value": 0.06431189603465512
+    },
+    {
+      "decoder_a": "gnn",
+      "decoder_b": "qldpc_pymatching_projected",
+      "mean_accuracy_diff": -0.15249999999999997,
+      "p_value": 0.004998333888703766
+    },
+    {
+      "decoder_a": "gnn",
+      "decoder_b": "repetition_majority",
+      "mean_accuracy_diff": -0.45375,
+      "p_value": 0.009330223258913695
+    },
+    {
+      "decoder_a": "hybrid_ai_plus_bitflip",
+      "decoder_b": "qldpc_bitflip",
+      "mean_accuracy_diff": -0.02024999999999999,
+      "p_value": 0.02332555814728424
+    },
+    {
+      "decoder_a": "hybrid_ai_plus_bitflip",
+      "decoder_b": "qldpc_pymatching_projected",
+      "mean_accuracy_diff": -0.15774999999999995,
+      "p_value": 0.00866377874041986
+    },
+    {
+      "decoder_a": "hybrid_ai_plus_bitflip",
+      "decoder_b": "repetition_majority",
+      "mean_accuracy_diff": -0.45899999999999996,
+      "p_value": 0.01299566811062979
+    },
+    {
+      "decoder_a": "qldpc_bitflip",
+      "decoder_b": "qldpc_pymatching_projected",
+      "mean_accuracy_diff": -0.13749999999999996,
+      "p_value": 0.010329890036654448
+    },
+    {
+      "decoder_a": "qldpc_bitflip",
+      "decoder_b": "repetition_majority",
+      "mean_accuracy_diff": -0.43875,
+      "p_value": 0.006664445184938354
+    },
+    {
+      "decoder_a": "qldpc_pymatching_projected",
+      "decoder_b": "repetition_majority",
+      "mean_accuracy_diff": -0.30125,
+      "p_value": 0.003332222592469177
+    }
+  ],
+  "ai_threshold_sweep": [
+    {
+      "decoder": "dense_nn",
+      "threshold": 0.25,
+      "exact_accuracy": 0.555,
+      "bit_accuracy": 0.9338125,
+      "syndrome_consistency": 0.56
+    },
+    {
+      "decoder": "dense_nn",
+      "threshold": 0.3,
+      "exact_accuracy": 0.555,
+      "bit_accuracy": 0.948,
+      "syndrome_consistency": 0.5725
+    },
+    {
+      "decoder": "dense_nn",
+      "threshold": 0.35,
+      "exact_accuracy": 0.555,
+      "bit_accuracy": 0.9559375,
+      "syndrome_consistency": 0.57
+    },
+    {
+      "decoder": "dense_nn",
+      "threshold": 0.4,
+      "exact_accuracy": 0.555,
+      "bit_accuracy": 0.96225,
+      "syndrome_consistency": 0.56875
+    },
+    {
+      "decoder": "dense_nn",
+      "threshold": 0.45,
+      "exact_accuracy": 0.555,
+      "bit_accuracy": 0.9665833333333333,
+      "syndrome_consistency": 0.565
+    },
+    {
+      "decoder": "dense_nn",
+      "threshold": 0.5,
+      "exact_accuracy": 0.555,
+      "bit_accuracy": 0.9707708333333334,
+      "syndrome_consistency": 0.5725
+    },
+    {
+      "decoder": "dense_nn",
+      "threshold": 0.55,
+      "exact_accuracy": 0.57125,
+      "bit_accuracy": 0.974625,
+      "syndrome_consistency": 0.59875
+    },
+    {
+      "decoder": "dense_nn",
+      "threshold": 0.6,
+      "exact_accuracy": 0.5775,
+      "bit_accuracy": 0.9776458333333333,
+      "syndrome_consistency": 0.61
+    },
+    {
+      "decoder": "dense_nn",
+      "threshold": 0.65,
+      "exact_accuracy": 0.58125,
+      "bit_accuracy": 0.9797708333333334,
+      "syndrome_consistency": 0.62375
+    },
+    {
+      "decoder": "gnn",
+      "threshold": 0.25,
+      "exact_accuracy": 0.555,
+      "bit_accuracy": 0.9640625,
+      "syndrome_consistency": 0.59125
+    },
+    {
+      "decoder": "gnn",
+      "threshold": 0.3,
+      "exact_accuracy": 0.555,
+      "bit_accuracy": 0.9640625,
+      "syndrome_consistency": 0.59125
+    },
+    {
+      "decoder": "gnn",
+      "threshold": 0.35,
+      "exact_accuracy": 0.555,
+      "bit_accuracy": 0.964375,
+      "syndrome_consistency": 0.59125
+    },
+    {
+      "decoder": "gnn",
+      "threshold": 0.4,
+      "exact_accuracy": 0.555,
+      "bit_accuracy": 0.9712291666666667,
+      "syndrome_consistency": 0.59875
+    },
+    {
+      "decoder": "gnn",
+      "threshold": 0.45,
+      "exact_accuracy": 0.5625,
+      "bit_accuracy": 0.9781875,
+      "syndrome_consistency": 0.6075
+    },
+    {
+      "decoder": "gnn",
+      "threshold": 0.5,
+      "exact_accuracy": 0.5625,
+      "bit_accuracy": 0.9799583333333334,
+      "syndrome_consistency": 0.64125
+    },
+    {
+      "decoder": "gnn",
+      "threshold": 0.55,
+      "exact_accuracy": 0.5625,
+      "bit_accuracy": 0.9800833333333333,
+      "syndrome_consistency": 0.64125
+    },
+    {
+      "decoder": "gnn",
+      "threshold": 0.6,
+      "exact_accuracy": 0.5625,
+      "bit_accuracy": 0.9800833333333333,
+      "syndrome_consistency": 0.64125
+    },
+    {
+      "decoder": "gnn",
+      "threshold": 0.65,
+      "exact_accuracy": 0.5625,
+      "bit_accuracy": 0.9800833333333333,
+      "syndrome_consistency": 0.64125
+    }
+  ],
+  "pseudo_thresholds": [
+    {
+      "code_family": "surface",
+      "pseudo_threshold": 0.0016666666666666666
+    },
+    {
+      "code_family": "repetition",
+      "pseudo_threshold": 0.001
+    },
+    {
+      "code_family": "qldpc:toy",
+      "pseudo_threshold": 0.001
+    },
+    {
+      "code_family": "qldpc:hgp",
+      "pseudo_threshold": 0.001
+    },
+    {
+      "code_family": "qldpc:lifted",
+      "pseudo_threshold": 0.001
+    }
+  ],
+  "dense_threshold": 0.55,
+  "gnn_threshold": 0.45,
+  "ci_seed_count": 5,
+  "qldpc_family": "mixed"
+}

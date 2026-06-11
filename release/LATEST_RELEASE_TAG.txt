@@ -1,0 +1,6 @@
+﻿release_date=20260413
+mode=tiny
+qldpc_family=mixed
+ci_seeds=2
+dense_grid=False
+release_zip=c:\Users\saipi\OneDrive\Desktop\Projects\Quantum_research\quantum-qec-project\release\quantum-qec-project-release-20260413.zip
